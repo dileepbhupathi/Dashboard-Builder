@@ -1,0 +1,157 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  background: #020617;
+}
+
+
+.toolbar button {
+  background: #1e293b;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.toolbar button:hover {
+  background: #334155;
+  transform: translateY(-1px);
+}
+
+
+.dashboard-container {
+  width: 100%;
+}
+
+
+.react-grid-item {
+  background: #020617;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid #1e293b;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.react-grid-item > div {
+  flex: 1;
+  overflow-y: auto;
+}
+
+
+.react-grid-item:hover {
+  border-color: #38bdf8;
+}
+
+
+input,
+textarea {
+  background: #020617;
+  border: 1px solid #334155;
+  color: white;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+button {
+  font-family: inherit;
+}
+
+.widget {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.widget-header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.widget-body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: #ef4444;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.todo-input input {
+  flex: 1;
+}
